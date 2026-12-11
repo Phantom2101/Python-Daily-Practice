@@ -206,4 +206,4 @@ _Difficulty bars count the problems listed below; the big number comes from your
 
 ---
 
-<sub>Auto-generated on 10 Dec 2026, 07:46 UTC by GitHub Actions from the practice notebooks and coding-platform data.</sub>
+<sub>Auto-generated on 11 Dec 2026, 09:19 UTC by GitHub Actions from the practice notebooks and coding-platform data.</sub>
